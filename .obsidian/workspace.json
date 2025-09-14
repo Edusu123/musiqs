@@ -1,0 +1,223 @@
+{
+  "main": {
+    "id": "5fcbbcf2bc3fe827",
+    "type": "split",
+    "children": [
+      {
+        "id": "566190265c92b337",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "85349c0a35152296",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Will Joseph Cook/Daisy Chains/Daisy Chains (F).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Daisy Chains (F)"
+            }
+          },
+          {
+            "id": "752d579808abf245",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "teoria musical essencial.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "teoria musical essencial"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b956594181e1babe",
+    "type": "split",
+    "children": [
+      {
+        "id": "bcf9e877a33d20f1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5677914667650b5b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2537ded38e70ecbf",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tempo de ",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e229c389fa54bf19",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 390.5
+  },
+  "right": {
+    "id": "1d394be67d5eaafe",
+    "type": "split",
+    "children": [
+      {
+        "id": "32312e8e554674c8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2379659dbc35233c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Batatinha/Conselheiro.pdf",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Conselheiro"
+            }
+          },
+          {
+            "id": "0c1ecb3b8d504f5b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Cartola/Preciso Me Encontrar.pdf",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Preciso Me Encontrar"
+            }
+          },
+          {
+            "id": "6b7295c8adfed4a3",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "974c24d0f5e933d6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Cartola/Preciso Me Encontrar.pdf"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Preciso Me Encontrar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "85349c0a35152296",
+  "lastOpenFiles": [
+    "teoria musical essencial.md",
+    "Pasted image 20250716152449.png",
+    "Will Joseph Cook/Daisy Chains/Daisy Chains (F).md",
+    "Untitled",
+    "Will Joseph Cook/Daisy Chains/Pasted image 20250709220349.png",
+    "Will Joseph Cook/Daisy Chains/Pasted image 20250709220221.png",
+    "Pasted image 20250413200244.png",
+    "Will Joseph Cook/Daisy Chains/tabs.txt",
+    "Will Joseph Cook/Daisy Chains",
+    "Will Joseph Cook",
+    "Dorival Caymmi/Marina/Marina.pdf",
+    "Mac DeMarco/Heart To Heart/Heart To Heart.pdf",
+    "Silva/Caju/Caju.pdf",
+    "Silva/Caju/Caju.md",
+    "Rodrigo Amarante/O Não Pedido de Casamento/O Não Pedido de Casamento.pdf",
+    "O Terno/A História Mais Velha do Mundo/A História Mais Velha do Mundo.pdf",
+    "Chico Buarque/Desalento/Desalento.pdf",
+    "Unknown Mortal Orchestra/Multi-Love/Multi-Love.md",
+    "Unknown Mortal Orchestra/So Good At Being In Trouble/So Good At Being In Trouble.md",
+    "Di Melo/João/João.md",
+    "Vulfpeck/Wait For The Moment/Wait For The Moment.md",
+    "Nelson Cavaquinho/Folhas Secas/Folhas Secas.md",
+    "Frank Sinatra/That`s Life/That`s Life.md",
+    "Mac DeMarco/Chamber of Reflection/Chamber of Reflection.md",
+    "Cazuza/Preciso Dizer Que Eu Te Amo/Preciso Dizer Que Eu Te Amo.md",
+    "Caetano Veloso/Como Dois e Dois/Como Dois e Dois.md",
+    "Los Hermanos/Fez-se Mar/Fez-se Mar.md",
+    "Céu/Bubuia/Bubuia.md",
+    "O Terno/Morto/Morto.md",
+    "Batatinha/Conselheiro/Conselheiro.md",
+    "Criolo/Menino Mimado/Menino Mimado.md",
+    "Criolo/Dilúvio de Solidão/Dilúvio de Solidão.md",
+    "Criolo/Pegue Pra Ela/Pegue Pra Ela.md",
+    "Chico Buarque/As Caravanas/As Caravanas.md",
+    "Chico Buarque/Desalento/Desalento.md",
+    "Milky Chance/Piano Song/Piano Song.md",
+    "Milky Chance/Bad Things/Bad Things.md",
+    "Djavan/Numa Esquina de Hanói/Numa Esquina de Hanói.md",
+    "Caetano Veloso/Saudosismo/Saudosismo.md"
+  ]
+}
